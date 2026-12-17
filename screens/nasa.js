@@ -5,7 +5,7 @@ import { pageTitle } from "../utils.js";
 const NASA = {
     render: async () => {
         pageTitle.textContent = 'NASA APOD';
-        const url = 'https://api.nasa.gov/planetary/apod?api_key=DEMO_KEY';
+        const url = 'https://science.nasa.gov/wp-json/wp/v2/apod-basic/?api_key=DEMO_KEY';
         const apod = await fetchAPI(url);
 
         // save to IndexedDB
