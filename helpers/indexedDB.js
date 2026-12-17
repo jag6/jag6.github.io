@@ -1,4 +1,4 @@
-export const NASAIndexedDB = (url, title, date, explanation) => {
+export const NASAIndexedDB = (hdurl, url, title, date, explanation) => {
     if(!window.indexedDB) {
         alert('no indexdb');
         return;
@@ -14,6 +14,7 @@ export const NASAIndexedDB = (url, title, date, explanation) => {
             date: date,
             explanation: explanation,
             title: title,
+            hdurl: hdurl,
             url: url,
         });
     };
@@ -100,7 +101,7 @@ export const getAllPreviousAPOD = () => {
             div.appendChild(iFrame);
         }else {
             let img = document.createElement('img');
-            img.src = apod.url;
+            img.src = apod.hdurl;
             img.alt = apod.title;
             div.appendChild(img);
         }
